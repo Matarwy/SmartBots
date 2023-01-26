@@ -102,7 +102,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -153,3 +152,9 @@ docker/portainer-data/certs/cert.pem
 docker/portainer-data/certs/key.pem
 docker/portainer-data/portainer.key
 docker/portainer-data/portainer.pub
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
